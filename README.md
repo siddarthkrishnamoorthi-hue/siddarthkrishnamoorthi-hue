@@ -38,7 +38,7 @@ public record Engineer
     public string Role      => "Team Lead, .NET Development @ Intellect Design Arena";
     public string[] Craft   => [".NET 8", "ASP.NET Core", "SQL Server", "Redis", "RabbitMQ", "gRPC"];
     public string[] Loves   => ["Low-latency APIs", "Event-driven design", "Clean architecture", "AI dev tools"];
-    public string[] Learning => ["Generative AI", "LLMs", "RAG", "AI agents", "Semantic Kernel"];
+    public string[] Learning => ["Generative AI", "LLMs", "RAG", "AI agents"];
     public string Mindset   => "Measure first. Optimise second. Ship with tests.";
     public string Currently => "Building open-source tools & sharing what I learn 🚀";
 }
