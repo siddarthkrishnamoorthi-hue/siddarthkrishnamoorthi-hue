@@ -122,14 +122,10 @@ public record Engineer
   <img src="https://img.shields.io/badge/Prompt%20Engineering-3E7C4F?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Prompt Engineering" />
   <img src="https://img.shields.io/badge/RAG-1B3A27?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />
   <img src="https://img.shields.io/badge/AI%20Agents-4E7D5B?style=for-the-badge&logo=robotframework&logoColor=white" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Semantic%20Kernel-2F5D3F?style=for-the-badge&logo=dotnet&logoColor=white" alt="Semantic Kernel" />
-  <img src="https://img.shields.io/badge/LangChain-3E7C4F?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Vector%20Databases-1B3A27?style=for-the-badge&logo=postgresql&logoColor=white" alt="Vector Databases" />
   <img src="https://img.shields.io/badge/MCP-4E7D5B?style=for-the-badge&logo=anthropic&logoColor=white" alt="Model Context Protocol" />
 </p>
 
-- 🔗 **Bringing Gen AI to .NET**: building LLM-powered features with Semantic Kernel, LangChain & LLM APIs
-- 📚 **RAG done right**: embeddings, vector search and grounding answers in real data
+- 🔗 **Bringing Gen AI to .NET**: building LLM-powered features & LLM APIs
 - 🤖 **AI agents & tool use**: agents that call APIs, reason over steps and automate dev workflows
 - ✍️ **Learning in public**: notes, experiments and mini-projects posted here and on LinkedIn
 
