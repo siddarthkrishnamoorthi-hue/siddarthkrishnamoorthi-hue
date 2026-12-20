@@ -17,7 +17,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=siddarthkrishnamoorthi-hue&label=Profile%20views&color=6A5AF9&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/📍-Chennai,%20India-00C6FF?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/Chennai,%20India-00C6FF?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/Experience-5%2B%20years-512BD4?style=flat-square" alt="Experience" />
   <img src="https://img.shields.io/badge/Open%20to-Collaborations-22C55E?style=flat-square" alt="Open to collaborations" />
 </p>
