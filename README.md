@@ -1,24 +1,24 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,50:6A5AF9,100:00C6FF&height=230&section=header&text=Siddarth%20Krishnamoorthi&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Senior%20Backend%20Engineer%20%E2%80%A2%20.NET%20%E2%80%A2%20Building%20in%20Public&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Siddarth Krishnamoorthi" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F5D3F,50:3E7C4F,100:7FB08A&height=230&section=header&text=Siddarth%20Krishnamoorthi&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Senior%20Backend%20Engineer%20%E2%80%A2%20.NET%20%E2%80%A2%20Building%20in%20Public&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Siddarth Krishnamoorthi" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddarth-krishnamoorthi/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7C6CFF&center=true&vCenter=true&width=640&lines=%E2%9A%A1+Fast%2C+reliable+.NET+APIs+at+scale;%F0%9F%9A%80+Cut+API+latency+150ms+%E2%86%92+50ms+for+100k%2B+DAU;%F0%9F%A7%A9+Distributed+systems+%C2%B7+Event-driven+%C2%B7+Clean+code;%F0%9F%A4%96+Shipping+with+AI+coding+agents;%F0%9F%93%A2+Building+%26+sharing+ideas+in+public" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6FA57C&center=true&vCenter=true&width=640&lines=%E2%9A%A1+Fast%2C+reliable+.NET+APIs+at+scale;%F0%9F%9A%80+Cut+API+latency+150ms+%E2%86%92+50ms+for+100k%2B+DAU;%F0%9F%A7%A9+Distributed+systems+%C2%B7+Event-driven+%C2%B7+Clean+code;%F0%9F%A4%96+Shipping+with+AI+coding+agents;%F0%9F%93%A2+Building+%26+sharing+ideas+in+public" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddarth-krishnamoorthi/"><img src="https://img.shields.io/badge/LinkedIn-Follow%20my%20journey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:siddarthkrishnamoorthi@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/siddarthkrishnamoorthi-hue?tab=followers"><img src="https://img.shields.io/github/followers/siddarthkrishnamoorthi-hue?label=Followers&style=for-the-badge&logo=github&color=512BD4" alt="GitHub followers" /></a>
+  <a href="https://github.com/siddarthkrishnamoorthi-hue?tab=followers"><img src="https://img.shields.io/github/followers/siddarthkrishnamoorthi-hue?label=Followers&style=for-the-badge&logo=github&color=2F5D3F" alt="GitHub followers" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=siddarthkrishnamoorthi-hue&label=Profile%20views&color=6A5AF9&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Chennai,%20India-00C6FF?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://img.shields.io/badge/Experience-5%2B%20years-512BD4?style=flat-square" alt="Experience" />
+  <img src="https://komarev.com/ghpvc/?username=siddarthkrishnamoorthi-hue&label=Profile%20views&color=3E7C4F&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Chennai,%20India-7FB08A?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Experience-5%2B%20years-2F5D3F?style=flat-square" alt="Experience" />
   <img src="https://img.shields.io/badge/Open%20to-Collaborations-22C55E?style=flat-square" alt="Open to collaborations" />
 </p>
 
@@ -83,8 +83,8 @@ public record Engineer
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/EF%20Core-6A5AF9?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-2F5D3F?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/EF%20Core-3E7C4F?style=flat-square&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white" />
   <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
@@ -127,7 +127,7 @@ public record Engineer
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=siddarthkrishnamoorthi-hue&theme=tokyonight&hide_border=true&background=0D1117&ring=6A5AF9&fire=00C6FF&currStreakLabel=00C6FF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=siddarthkrishnamoorthi-hue&theme=tokyonight&hide_border=true&background=0D1117&ring=3E7C4F&fire=7FB08A&currStreakLabel=7FB08A&currStreakNum=E6EDF3&sideNums=7FB08A&sideLabels=A8B2B9&dates=8B949E&stroke=2F5D3F" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -153,5 +153,5 @@ public record Engineer
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:6A5AF9,100:512BD4&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7FB08A,50:3E7C4F,100:2F5D3F&height=120&section=footer" width="100%" alt="footer" />
 </p>
