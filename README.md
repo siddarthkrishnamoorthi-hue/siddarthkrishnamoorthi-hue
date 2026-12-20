@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddarth-krishnamoorthi/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6FA57C&center=true&vCenter=true&width=640&lines=%E2%9A%A1+Fast%2C+reliable+.NET+APIs+at+scale;%F0%9F%9A%80+Cut+API+latency+150ms+%E2%86%92+50ms+for+100k%2B+DAU;%F0%9F%A7%A9+Distributed+systems+%C2%B7+Event-driven+%C2%B7+Clean+code;%F0%9F%A4%96+Shipping+with+AI+coding+agents;%F0%9F%93%A2+Building+%26+sharing+ideas+in+public" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6FA57C&center=true&vCenter=true&width=640&lines=%E2%9A%A1+Fast%2C+reliable+.NET+APIs+at+scale;%F0%9F%9A%80+Cut+API+latency+150ms+%E2%86%92+50ms+for+100k%2B+DAU;%F0%9F%A7%A9+Distributed+systems+%C2%B7+Event-driven+%C2%B7+Clean+code;%F0%9F%A7%A0+Learning+Gen+AI%3A+LLMs%2C+RAG+%26+AI+agents;%F0%9F%A4%96+Shipping+with+AI+coding+agents;%F0%9F%93%A2+Building+%26+sharing+ideas+in+public" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,6 +19,7 @@
   <img src="https://komarev.com/ghpvc/?username=siddarthkrishnamoorthi-hue&label=Profile%20views&color=3E7C4F&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/Chennai,%20India-7FB08A?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://img.shields.io/badge/Experience-5%2B%20years-2F5D3F?style=flat-square" alt="Experience" />
+  <img src="https://img.shields.io/badge/Learning-Gen%20AI-3E7C4F?style=flat-square&logo=huggingface&logoColor=white" alt="Learning Gen AI" />
   <img src="https://img.shields.io/badge/Open%20to-Collaborations-22C55E?style=flat-square" alt="Open to collaborations" />
 </p>
 
@@ -28,7 +29,7 @@
 
 I'm a **backend engineer** who loves making software **fast, reliable and easy to test**. For 5+ years I've designed and shipped **.NET services and REST APIs** in C#, ASP.NET Core and SQL Server, from high-traffic gaming platforms to UK wealth-management systems.
 
-Now I'm **building in public**: open-source tools, performance deep-dives and AI-powered experiments, shared here and on [LinkedIn](https://www.linkedin.com/in/siddarth-krishnamoorthi/). ⭐ Star what helps you, and let's learn together.
+Now I'm **building in public**: open-source tools, performance deep-dives and my **Gen AI learning journey** 🧠, shared here and on [LinkedIn](https://www.linkedin.com/in/siddarth-krishnamoorthi/). ⭐ Star what helps you, and let's learn together.
 
 ```csharp
 public record Engineer
@@ -37,6 +38,7 @@ public record Engineer
     public string Role      => "Team Lead, .NET Development @ Intellect Design Arena";
     public string[] Craft   => [".NET 8", "ASP.NET Core", "SQL Server", "Redis", "RabbitMQ", "gRPC"];
     public string[] Loves   => ["Low-latency APIs", "Event-driven design", "Clean architecture", "AI dev tools"];
+    public string[] Learning => ["Generative AI", "LLMs", "RAG", "AI agents", "Semantic Kernel"];
     public string Mindset   => "Measure first. Optimise second. Ship with tests.";
     public string Currently => "Building open-source tools & sharing what I learn 🚀";
 }
@@ -108,6 +110,28 @@ public record Engineer
 | 🚢 **Delivery** | CI/CD (Jenkins, Argo CD, Azure DevOps) · Docker · Kubernetes · SonarQube quality gates |
 
 </details>
+
+---
+
+## 🧠 Currently Learning: Generative AI
+
+> I'm deep into **Gen AI** right now and sharing what I learn as I go. Follow along! 🌱
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-2F5D3F?style=for-the-badge&logo=huggingface&logoColor=white" alt="LLMs" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-3E7C4F?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/RAG-1B3A27?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI%20Agents-4E7D5B?style=for-the-badge&logo=robotframework&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Semantic%20Kernel-2F5D3F?style=for-the-badge&logo=dotnet&logoColor=white" alt="Semantic Kernel" />
+  <img src="https://img.shields.io/badge/LangChain-3E7C4F?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Vector%20Databases-1B3A27?style=for-the-badge&logo=postgresql&logoColor=white" alt="Vector Databases" />
+  <img src="https://img.shields.io/badge/MCP-4E7D5B?style=for-the-badge&logo=anthropic&logoColor=white" alt="Model Context Protocol" />
+</p>
+
+- 🔗 **Bringing Gen AI to .NET**: building LLM-powered features with Semantic Kernel, LangChain & LLM APIs
+- 📚 **RAG done right**: embeddings, vector search and grounding answers in real data
+- 🤖 **AI agents & tool use**: agents that call APIs, reason over steps and automate dev workflows
+- ✍️ **Learning in public**: notes, experiments and mini-projects posted here and on LinkedIn
 
 ---
 
