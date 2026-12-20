@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F5D3F,50:3E7C4F,100:7FB08A&height=230&section=header&text=Siddarth%20Krishnamoorthi&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Senior%20Backend%20Engineer%20%E2%80%A2%20.NET%20%E2%80%A2%20Building%20in%20Public&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Siddarth Krishnamoorthi" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B3A27,50:2F5D3F,100:4E7D5B&height=230&section=header&text=Siddarth%20Krishnamoorthi&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Senior%20Backend%20Engineer%20%E2%80%A2%20.NET%20%E2%80%A2%20Building%20in%20Public&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Siddarth Krishnamoorthi" />
 </p>
 
 <p align="center">
@@ -153,5 +153,5 @@ public record Engineer
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7FB08A,50:3E7C4F,100:2F5D3F&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4E7D5B,50:2F5D3F,100:1B3A27&height=120&section=footer" width="100%" alt="footer" />
 </p>
